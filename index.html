@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container-fluid ">
+        <header class=" row d-flex flex-wrap justify-content-center py-3 bg-dark">
+            <a href="/"
+                class=" col-lg-5 col-6 d-flex align-items-center  mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none text-white ">
+                <i class="fa-solid fa-pizza-slice text-warning fs-4 ms-5"></i>
+                <span class="fs-1 text-white">Pizza</span>
+                <span class="text-warning">DELICIOUS</span>
+            </a>
+
+            <ul class="nav nav-pills col-lg-7 d-lg-flex d-none gap-4">
+                <li class="nav-item"><a href="#" class="nav-link ">Home</a></li>
+                <li class="nav-item"><a href="#" class="nav-link ">Menu</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+            </ul>
+
+            <i class="fa-solid fa-bars col-6  d-lg-none text-white text-center fs-2"></i>
+        </header>
+    </div>
+    <section>
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active slide1">
+                    <div class="container-fluid carousel-content">
+                        <div class="row d-flex flex-row align-items-center justify-content-end">
+
+                            <div class="col-lg-6 text-white mt-5 text-lg-end text-center lh-lg">
+                                <h6 class="text-warning"><i>Delicious</i></h6>
+                                <h3 class="uppercase display-3 fw-bold ">Italian cuizine</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Non velit voluptatibus
+                                    pariatur dolore </p>
+                                <button type="button" class="btn btn-outline-light active bg-warning rounded-0">Order
+                                    Now</button>
+                                <button type="button" class="btn btn-outline-light rounded-0">View Menu</button>
+                            </div>
+                            <div class="col-lg-6 mt-5 pt-5 text-sm-center">
+                                <img src="./bg_1.png.webp" height="400vh">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item slide2">
+                    <div class="container-fluid content">
+                        <div class="row d-flex flex-row-reverse align-items-center justify-content-end">
+
+                            <div class="col-lg-6 text-white mt-5 text-lg-start text-center lh-lg">
+                                <h6 class="text-warning"><i>Delicious</i></h6>
+                                <h3 class="uppercase display-3 fw-bold ">Italian cuizine</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Non velit voluptatibus
+                                    pariatur dolore </p>
+                                <button type="button" class="btn btn-outline-light active bg-warning rounded-0">Order
+                                    Now</button>
+                                <button type="button" class="btn btn-outline-light rounded-0">View Menu</button>
+                            </div>
+                            <div class="col-lg-6 mt-5 pt-5 text-sm-center">
+                                <img src="./bg_2.png.webp" height="400vh">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item slide3">
+                    <div class="container carousel-content">
+                        <div class="row d-flex align-items-center justify-content-center ">
+                            <div class="col-lg-12 text-white text-center lh-lg mt-7">
+                                <h6 class="text-warning"><i>Welcome</i></h6>
+                                <h3 class="uppercase display-3 fw-bold ">We cooked your<br /> desired pizza recipe</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Non velit voluptatibus
+                                    pariatur dolore </p>
+                                <button type="button" class="btn btn-outline-light active bg-warning rounded-0">Order
+                                    Now</button>
+                                <button type="button" class="btn btn-outline-light rounded-0">View Menu</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+    </section>
+
+
+    <section>
+        <div class="container-fluid">
+            <div class="row lh-lg ">
+                <div class="col-lg-3 bg-black d-lg-flex justify-content-center align-items-center py-4 ">
+                    <div>
+                        <i class="fa-solid fa-phone text-warning ms-lg-2"></i>
+                    </div>
+                    <div>
+                        <p class="text-start ps-4 text-white">000 (123) 456 7890 <br /><span class="opacity-25">A small
+                                river named Duden flows</span></p>
+                    </div>
+                </div>
+                <div class="col-lg-3 bg-black d-lg-flex justify-content-center align-items-center ">
+                    <div>
+                        <i class="fa-solid fa-location-crosshairs text-warning ms-lg-2"></i>
+                    </div>
+                    <div>
+                        <p class="text-start ps-4 text-white">198 West 21th Street<br /><span class="opacity-25">Suite
+                                721 New York NY 10016</span></p>
+                    </div>
+                </div>
+                <div class="col-lg-3 bg-black d-lg-flex justify-content-center align-items-center">
+                    <div>
+                        <i class="fa-solid fa-clock text-warning ms-lg-2 "></i>
+                    </div>
+                    <div>
+                        <p class="text-start ps-4 text-white">
+                            Open Monday-Friday<br /><span class="opacity-25">8:00am - 9:00pm</span></p>
+                    </div>
+
+
+                </div>
+                <div class="col-lg-3 bg-warning d-flex justify-content-evenly align-items-center py-5 ">
+                    <i class="fa-brands fa-twitter text-white"></i>
+                    <i class="fa-brands fa-facebook text-white"></i>
+                    <i class="fa-brands fa-instagram text-white"></i>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+        <div class="container-fluid  edit">
+            <div class="row d-flex ">
+                <div class="col-lg-6 m-0 p-0">
+                    <img src="./about.jpg.webp" alt="" class="img-fluid" style="height: 400px;">
+                </div>
+
+                <div
+                    class="col-lg-6 text-white text-start d-flex flex-column justify-content-center flex-wrap mt-5 ps-5">
+                    <h3>Welcome to <span class="text-warning"><i class="fa-solid fa-pizza-slice"></i>Pizza</span>A
+                        <br /> Restaurant
+                    </h3>
+                    <p class="opacity-50">On her way she met a copy. The copy warned the Little Blind Text, that where
+                        it came from it would have been rewritten a thousand times and everything that was left from its
+                        origin would be the word "and" and the Little Blind Text should turn around and return to its
+                        own, safe country. But nothing the copy said could convince her and so it didn’t take long until
+                        a few insidious Copy Writers ambushed her, made her drunk with Longe and Parole and dragged her
+                        into their agency, where they abused her for their.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container-fluid back lh-lg">
+            <div class="row text-center pt-5">
+                <p class="display-5 text-black">Our Services</p>
+                <p class="opacity-75">Far far away, behind the word mountains, far from the countries <br />Vokalia and
+                    Consonantia, there live the blind texts.</p>
+            </div>
+            <div class="row py-5 my-lg-5 ">
+                <div class="col-lg-4 text-center ">
+                    <div>
+                        <i class="fa-solid fa-plate-wheat border border-dark p-4 fs-2"></i>
+                    </div><br />
+                    <div>
+                        <h4>Healthy Foods</h4><br />
+                        <p>Even the all-powerful Pointing has no control about the blind texts it is an almost
+                            unorthographic.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <div>
+                        <i class="fa-solid fa-person-biking border border-dark  p-4 fs-2 transition-icon"></i>
+                    </div><br />
+                    <div>
+                        <h4>Fastest Delivery</h4><br />
+                        <p>Even the all-powerful Pointing has no control about the blind texts it is an almost
+                            unorthographic.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <div>
+                        <i class="fa-solid fa-pizza-slice border border-dark  p-4 fs-2"></i>
+                    </div><br />
+                    <div>
+                        <h4>Original Recipes</h4><br />
+                        <p>Even the all-powerful Pointing has no control about the blind texts it is an almost
+                            unorthographic.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container-fluid px-0 back2 mx-0">
+            <div class="row text-center text-white py-5 lh-lg gx-0">
+                <div class="col">
+                    <h3 class="fw-bold fs-1">Hot Pizza Meals</h3><br />
+                    <p class="opacity-50">Far far away, behind the word mountains, far from the countries <br />Vokalia
+                        and Consonantia, there live the blind texts.</p>
+                </div>
+            </div>
+
+            <div class="row gx-0 ">
+                <div class="col-lg-4 d-flex justify-content-center">
+                    <div class="card border-0 rounded-0 shadow" style="width: 18rem">
+                        <img src="./pizza-1.jpg.webp" class="card-img-top" alt="..."
+                            style="height: 200px;object-fit:cover">
+                        <div class="card-body bg-secondary text-white">
+                            <h5 class="card-title fw-bold">Italian Pizza</h5>
+                            <p class="card-text">Far far away, behind the word mountains, far from the countries Vokalia
+                                and Consonantia</p>
+                            <a href="#" class="btn btn-light border-dark">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 d-flex justify-content-center mt-lg-0 mt-5">
+                    <div class="card border-0 rounded-0 shadow" style="width: 18rem ;object-fit:cover">
+                        <img src="./pizza-2.jpg.webp" class="card-img-top" alt="..." style="height: 200px;">
+                        <div class="card-body bg-secondary text-white">
+                            <h5 class="card-title fw-bold">Greek Pizza</h5>
+                            <p class="card-text">Far far away, behind the word mountains, far from the countries Vokalia
+                                and Consonantia</p>
+                            <a href="#" class="btn btn-light border-dark">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 d-flex justify-content-center mt-lg-0 mt-5">
+                    <div class="card border-0 rounded-0 shadow" style="width: 18rem;object-fit:cover">
+                        <img src="./pizza-3.jpg.webp" class="card-img-top" alt="..." style="height: 200px;">
+                        <div class="card-body bg-secondary text-white">
+                            <h5 class="card-title fw-bold">Caucasian Pizza</h5>
+                            <p class="card-text">Far far away, behind the word mountains, far from the countries Vokalia
+                                and Consonantia</p>
+                            <a href="#" class="btn btn-light border-dark">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row gx-0 py-5">
+                <div class="col-lg-4 d-flex justify-content-center">
+                    <div class="card border-0 rounded-0 shadow" style="width: 18rem">
+                        <img src="./pizza-4.jpg.webp" class="card-img-top" alt="..."
+                            style="height: 200px;object-fit:cover">
+                        <div class="card-body bg-secondary text-white">
+                            <h5 class="card-title fw-bold">American Pizza
+                            </h5>
+                            <p class="card-text">Far far away, behind the word mountains, far from the countries Vokalia
+                                and Consonantia</p>
+                            <a href="#" class="btn btn-light border-dark">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 d-flex justify-content-center mt-lg-0 mt-5">
+                    <div class="card border-0 rounded-0 shadow" style="width: 18rem ;object-fit:cover">
+                        <img src="./pizza-5.jpg.webp" class="card-img-top" alt="..." style="height: 200px;">
+                        <div class="card-body bg-secondary text-white">
+                            <h5 class="card-title fw-bold">Tomatoe Pie</h5>
+                            <p class="card-text">Far far away, behind the word mountains, far from the countries Vokalia
+                                and Consonantia</p>
+                            <a href="#" class="btn btn-light border-dark">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 d-flex justify-content-center mt-lg-0 mt-5">
+                    <div class="card border-0 rounded-0 shadow" style="width: 18rem;object-fit:cover">
+                        <img src="./pizza-6.jpg.webp" class="card-img-top" alt="..." style="height: 200px;">
+                        <div class="card-body bg-secondary text-white">
+                            <h5 class="card-title fw-bold">Margherita</h5>
+                            <p class="card-text">Far far away, behind the word mountains, far from the countries Vokalia
+                                and Consonantia</p>
+                            <a href="#" class="btn btn-light border-dark">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container-fluid bg-dark">
+            <div class="row">
+                <div class="col-lg-3  mb-lg-0 mb-4 d-flex justify-content-center px-0">
+                    <a href="#"><img src="./gallery-1.jpg.webp" alt=""
+                            style="width: 100%; height: 250px; object-fit: cover;"></a>
+                    
+                </div>
+                <div class="col-lg-3 mb-lg-0 mb-4 d-flex justify-content-center px-0">
+                    <a href="#"><img src="./gallery-2.jpg.webp" alt=""
+                            style="width:  100%; height: 250px; object-fit: cover;"></a>
+                </div>
+                <div class="col-lg-3 mb-lg-0 mb-4 d-flex justify-content-center px-0">
+                    <a href="#"><img src="./gallery-3.jpg.webp" alt=""
+                            style="width:  100%; height: 250px; object-fit: cover;"></a>
+                </div>
+                <div class="col-lg-3 mb-lg-0 mb-4 d-flex justify-content-center px-0">
+                    <a href="#"><img src="./gallery-4.jpg.webp" alt=""
+                            style="width: 100%; height: 250px; object-fit: cover;"></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+    <div class="container-fluid hello lh-lg">
+        <footer class="row py-5 px-5 ">
+            <div class="col-lg-3 mb-3 text-white "> 
+                <h5>About Us</h5><br />
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                <i class="fa-brands fa-twitter me-3 fs-3"></i>
+                <i class="fa-brands fa-facebook me-3 fs-3"></i>
+                <i class="fa-brands fa-instagram fs-3" ></i>
+            </div>
+            
+            <div class="col-lg-3 mb-3 text-white">
+                <h5>Recent Blog</h5><br/>
+                <ul class="nav flex-column text-white">
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white ">Even the all-powerful Pointing has no control about</a></li><br />
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white">Even the all-powerful Pointing has no control about</a></li>
+                    
+                </ul>
+            </div>
+            <div class="col-lg-3 mb-3 text-white">
+                <h5>Services</h5><br />
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white">Cooked</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white">Deliver</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white">Quality</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white">Foods</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white">Mixed</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 mb-3 text-white">
+                <h5>Have a Question?</h5><br />
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white"><i class="fa-solid fa-location-pin fs-3"></i></a><span>
+                        203 Fake St. Mountain View, San Francisco, California, USA
+                    </span>
+                    </li><br />
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white"><i class="fa-solid fa-phone fs-3"></i></a>
+                        <span>+123456789</span>
+                    </li><br />
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-white"><i class="fa-solid fa-envelope-circle-check fs-2"></i></a>
+                        <span>abc@6gmail.com</span>
+                    </li><br />
+                    
+                </ul>
+            </div>
+        </footer>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

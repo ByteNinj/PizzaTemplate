@@ -1,0 +1,79 @@
+.nav-link 
+{
+    
+    color: white;
+    opacity: 0.6;
+    
+}
+
+.nav-link:hover 
+{
+    color: rgb(239, 204, 28);
+    opacity: 1;
+
+}
+.carousel-item
+{
+  height: 120vh;
+  width: 100%;
+  background-position: center;
+  background-size: cover;
+  line-height: 1.8;
+}
+
+.slide1
+{
+   background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)) , url('./bg_1.jpg.webp'); 
+}
+
+.slide2
+{
+   background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)) , url('./bg_1.jpg.webp'); 
+}
+.slide3
+{
+   background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)) , url('./bg_3.jpg.webp'); 
+   
+}
+
+.mt-7
+{
+    margin-top: 10rem;
+}
+
+.edit
+{
+    background-color: #1A1A1A;
+}
+
+
+.back
+{
+    background-image: url("./food.png.webp");
+    background-size: cover;
+    max-width: 100%;
+    min-height: 150vh;
+   
+    
+}
+.border
+{
+   transition: all 1s ease-in 0s;
+   background-color: rgb(243, 235, 120);
+}
+.border:hover
+{
+    transform: rotate(360deg);
+     background-color: rgb(128, 228, 186);
+}
+
+.back2
+{
+     background-color: #1A1A1A;
+}
+
+.hello
+{
+    background-color:#1A1A1A;
+    min-height: 500px;
+}
